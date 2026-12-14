@@ -3,6 +3,8 @@
 One fill-in prompt formula for clean product photos, plus one
 filled example for a small, specific product. Swap only the
 bracketed slots; keep the final quality clause fixed.
+Revision note (2026-12-14): comment-only touch-up, entry unchanged.
+Approved for submission 2026-12-14; wording left exactly as reviewed.
 """
 import os
 
